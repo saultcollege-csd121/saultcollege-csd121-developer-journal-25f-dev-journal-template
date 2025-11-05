@@ -86,3 +86,36 @@ I created a fully functional Tic Tac Toe game in Java using three classes: `Boar
 - Input validation: I initially only accepted moves like `1 1`, but realized players might type `1,1`. I updated the code to accept both formats.
 - Win detection: I had to carefully check rows, columns, and diagonals to ensure the game ends correctly.
 - Commenting: I wanted my comments to reflect my learning process, so I rewrote them in a beginner-friendly style.
+
+# Developer Journal – Lab 4: Maven and JUnit
+
+**What I built**
+- Successfully configured Maven with JUnit and JColor dependencies in pom.xml
+- Refreshed the Maven project and confirmed dependencies in External Libraries
+- Generated a JavaDoc site for the entire project and explored the documentation structure
+- Took a screenshot of the Board class JavaDoc and added it to the lab4 package
+- Used the JColor library to visually distinguish error messages from regular output in Console.java
+- Created unit tests for the Col.from method, including case-insensitive and invalid input scenarios
+- Created unit tests for the Board class using Position, Row, and Col enums
+- Fixed compilation errors by correctly importing and referencing enums across packages
+
+**What I learned**
+- How to structure and run JUnit tests in IntelliJ using Maven
+- The importance of matching enum references correctly (e.g., using Row.Top instead of Position.Row.Top)
+- How to interpret and resolve IntelliJ compilation errors related to unresolved symbols
+- How to use Java records and enums together to represent board positions
+- How to apply color formatting to console output using JColor for better user experience
+- How to generate and navigate JavaDoc to understand and document code structure
+
+**Problems I overcame**
+
+- IntelliJ not recognizing Maven commands due to incorrect project structure
+- Compilation errors in BoardTest.java caused by incorrect enum references
+- Misuse of Color instead of PlayerToken in early test drafts
+- Understanding how to use Position, Row, and Col together to define board coordinates
+
+## Link_ChatGPT
+
+I used ChatGPT to help me better understand the lab requirements.Below are links to my ChatGPT chats.
+
+
