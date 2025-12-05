@@ -119,3 +119,68 @@ I created a fully functional Tic Tac Toe game in Java using three classes: `Boar
 I used ChatGPT to help me better understand the lab requirements.Below are links to my ChatGPT chats.
 
 
+# Developer Journal – Lab 6: Tap the Target
+
+ **Objectives**
+The primary objective of this project is to apply the concepts learned in class to develop a functional JavaFX game application. Specifically, the project aims to:
+•	Create an interactive reaction game where players click on targets within a time limit.
+•	Utilize JavaFX control structures, event handling, animation, and layout management.
+•	Implement game logic including scoring, accuracy tracking, and level progression.
+•	Provide a simple and engaging user interface with clear feedback and sound effects
+
+**Features**
+•	Interactive game interface with Start and Stats buttons.
+•	Multiple colored circles with randomized positions and sizes.
+•	Mission: click only blue circles to score points.
+•	Score and level tracking.
+•	Timer countdown (30 seconds).
+•	Level progression every 5 hits (increases speed).
+•	Final stats alert with score, accuracy, and level.
+•	Optional sound effects for hits and misses.
+
+**Code Structure**
+The project begins with a set of import statements that bring in essential JavaFX and Java utilities required for the game. These imports provide access to various functionalities such as UI controls (buttons, labels, alerts), layout panes (BorderPane, HBox, Pane), shapes and colors (Circle, Color), event handling (mouse clicks), animations (Timeline, KeyFrame), and sound effects (AudioClip). Additionally, Java utilities like Random and List support the game logic and data management.
+This clear organization of imports not only enhances code readability but also highlights the modular design of the application, where each imported package serves a specific purpose in building the game's functionality. For example, JavaFX controls manage user interface elements, animation classes handle dynamic movements, and utility classes support the underlying game logic.
+
+•	Main.java: contains the entire game logic and UI setup.
+•	start(Stage): sets up the layout and event bindings.
+•	startGame(): resets the game state and starts timelines.
+•	createTarget(): generates a circle with random color and size.
+•	moveTargets(): repositions circles periodically.
+•	handleClick(Circle): processes user clicks and updates the score.
+•	endGame(): stops the game and shows final stats.
+•	showStats(): displays quick stats in the score label.
+•	Helper methods: placeCircleRandomly, randomColor, startMoveTimeline, restartMoveTimeline, startTimerTimeline, stopTimelines.
+
+**Execution Flow**
+1.  User clicks "Start".
+2.	Game state resets and circles appear.
+3.	Timelines begin: one for movement, one for countdown.
+4.	User clicks circles; only blue ones count.
+5.	Every 5 hits, the level increases and movement speeds up.
+6.	After 30 seconds, the game ends and stats are shown.
+
+ **Event Handling**
+•	setOnAction for Start and Stats buttons.
+•	setOnMouseClicked for each circle.
+•	Implements EventHandler via lambda expressions.
+
+**Error Handling**
+•	Prevents negative scores using (0, score - 1).
+•	Uses try-catch blocks to safely load sound files.
+•	Guards against multiple endGame() calls with the gameRunning flag
+
+**Final Project Checklist**
+•	Coherent purpose: reaction game.
+•	Uses layout panes: BorderPane, HBox, Pane.
+•	Includes at least three different node types: Button, Label, Circle.
+•	Implements event handling.
+•	Levels, accuracy, sound, final alert.
+•	Code is organized and commented.
+
+## Link_ChatGPT
+
+I used ChatGPT to help me better understand the lab requirements.Below are links to my ChatGPT chats.
+https://chatgpt.com/share/6932635e-30ec-8009-b834-8f89b6a82bc3
+
+
